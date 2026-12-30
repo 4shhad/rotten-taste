@@ -1,6 +1,6 @@
 # Release notes
 
-## Rotten Taste v0.1.0-beta · Unreleased
+## [Rotten Taste v0.1.0-beta](https://github.com/4shhad/rotten-taste/releases/tag/v0.1.0-beta) · 31 December 2026 (IST)
 
 The first beta brings movies, TV shows, anime, manga, books, songs, albums, video games and comics into one journal. Navigate from the interactive desk, browse physical shelves and switch the desk, TV office and video shop between daylight and night.
 

@@ -59,6 +59,6 @@ A commit does not publish the site. Keep the current Vercel project disconnected
 
 ## Status and rights
 
-**v0.1.0-beta is a draft.** The live site and repository release have separate approvals. The repository includes runtime derivatives. Original references, private authoring inputs and user data stay outside it.
+[Rotten Taste v0.1.0-beta](https://github.com/4shhad/rotten-taste/releases/tag/v0.1.0-beta) is the first public beta. The live website is deployed separately. The repository includes runtime derivatives. Original references, private authoring inputs and user data stay outside it.
 
 The original code is [all rights reserved](LICENSE) during beta. See [credits and third-party terms](CREDITS.md) before reusing media. Keep the hosted project personal and noncommercial.
