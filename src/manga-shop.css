@@ -1,0 +1,688 @@
+main.browse.mangaStore {
+	--floor-h: max(58.334vw, calc(100dvh - 165px), 485px);
+	--optics: max(100vw, calc(var(--floor-h) * 12 / 7));
+	padding-top: 0;
+}
+body:has(main.browse.mangaStore) .return {
+	position: absolute;
+	z-index: 2;
+	color: #fff8e7;
+	left: 3.4vw;
+	width: auto;
+	text-shadow: 0 1px 3px #000;
+	padding: 12px 0;
+	font-size: 14px;
+}
+.browse.mangaStore > section:first-child {
+	width: 100vw;
+	margin-inline: calc(50% - 50vw);
+	min-height: 101px;
+	padding: 12px 3.4vw 8px;
+	display: grid;
+	grid-template-columns: minmax(150px, 18%) 1fr auto;
+	gap: 3px 20px;
+	color: #fff9ea;
+	text-shadow:
+		0 1px 4px #130a05,
+		0 0 9px #100904a8;
+	background:
+		linear-gradient(180deg, #100d10ba, #15111780 72%, transparent),
+		#3c342d url(/manga-ceiling.webp) 50% bottom / var(--optics) auto no-repeat;
+}
+.browse.mangaStore > section:first-child .spread {
+	display: contents;
+}
+.browse.mangaStore .spread h1 {
+	grid-area: 1 / 1 / 3 / 2;
+	align-self: center;
+	padding-top: 25px;
+	font-size: clamp(38px, 3.6vw, 58px);
+}
+.browse.mangaStore .spread button {
+	grid-area: 1 / 3;
+	justify-self: end;
+	align-self: center;
+}
+.browse.mangaStore .tools {
+	grid-area: 1 / 2;
+	flex-wrap: nowrap;
+	gap: 9px;
+	margin: 0;
+	min-width: 0;
+}
+.browse.mangaStore .tools .search {
+	flex: 1 1 30%;
+	min-width: 130px;
+	border-color: #fff9;
+}
+.browse.mangaStore .tools input[type="search"] {
+	background: transparent;
+	color: inherit;
+	font-size: 16px;
+	padding: 7px 0;
+	text-shadow: inherit;
+}
+.browse.mangaStore .tools input::placeholder {
+	color: #fffaeeea;
+}
+.browse.mangaStore section :is(select, button) {
+	font-size: 14px;
+	padding: 8px 10px;
+	border-color: #fffae875;
+	text-shadow: inherit;
+	border-radius: 5px;
+	background: #110b081f;
+	color-scheme: dark;
+}
+.browse.mangaStore section :is(select, button):hover {
+	background: #100c0955;
+	border-color: #fff8dc;
+}
+.browse.mangaStore section :is(button, input, select):focus-visible {
+	outline: 2px solid #ffda91;
+	outline-offset: 2px;
+}
+.browse.mangaStore select option {
+	color: #211c17;
+	background: #f6eedf;
+}
+.browse.mangaStore .sub {
+	grid-area: 2 / 2 / 3 / -1;
+	margin: 0;
+	gap: 5px 22px;
+	border: none;
+	align-self: start;
+}
+.browse.mangaStore .sub label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	cursor: pointer;
+}
+.browse.mangaStore .sub input {
+	margin: 0;
+	accent-color: #8b3025;
+}
+.browse.mangaStore .sub small {
+	color: inherit;
+}
+.browse.mangaStore section details {
+	grid-area: 3 / 2 / 4 / -1;
+	margin: 0;
+	border: none;
+	padding: 0;
+}
+.browse.mangaStore details[open] input {
+	background: #16110dbb;
+}
+.browse.mangaStore .sub button {
+	padding: 3px 7px;
+	font-size: inherit;
+	gap: 5px;
+}
+@media (max-width: 1100px), (max-aspect-ratio: 3 / 2) {
+	main.browse.mangaStore {
+		--floor-h: min(74vw, max(58.334vw, calc(100dvh - 276px), 420px));
+	}
+	.browse.mangaStore > section:first-child {
+		min-height: 212px;
+		padding: 10px 3.4vw;
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: 3px 10px;
+		align-content: center;
+		background-size:
+			auto,
+			var(--optics) 100%;
+	}
+	.browse.mangaStore .spread h1 {
+		grid-area: 1 / 1;
+		font-size: 34px;
+		padding-top: 26px;
+	}
+	.browse.mangaStore .spread button {
+		grid-area: 1 / 2;
+		margin-top: 17px;
+	}
+	.browse.mangaStore .tools {
+		grid-area: 2 / 1 / 3 / -1;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 5px;
+		overflow: visible;
+	}
+	.browse.mangaStore .tools .search {
+		min-width: 0;
+		flex: 1 1 195px;
+	}
+	.browse.mangaStore .tools select {
+		max-width: none;
+		min-width: 0;
+		flex: 1 1 100px;
+	}
+	.browse.mangaStore .sub {
+		grid-area: 3 / 1 / 4 / -1;
+		margin-top: 6px;
+	}
+	.browse.mangaStore section details {
+		grid-area: 4 / 1 / 5 / -1;
+	}
+}
+@media (max-width: 600px) {
+	.browse.mangaStore > section:first-child {
+		min-height: 250px;
+		gap: 4px;
+		background-size:
+			auto,
+			var(--optics) 100%;
+	}
+	.browse.mangaStore .tools .search {
+		flex-basis: 100%;
+		gap: 4px;
+	}
+	.browse.mangaStore .tools select {
+		flex: 1 1 43%;
+		width: 44%;
+		font-size: 13px;
+		padding: 7px 2px;
+	}
+	.browse.mangaStore .spread h1 {
+		font-size: 30px;
+	}
+	.browse.mangaStore .spread button {
+		font-size: 12px;
+		padding: 6px 3px;
+		gap: 2px;
+	}
+	.browse.mangaStore .spread button svg {
+		width: 14px;
+	}
+	.browse.mangaStore .sub {
+		gap: 5px 10px;
+	}
+	.browse.mangaStore .sub label {
+		font-size: 12px;
+		gap: 4px;
+	}
+	main.browse.mangaStore {
+		--floor-h: min(74vw, max(405px, calc(100dvh - 314px)));
+	}
+}
+
+@media (max-height: 520px) and (min-width: 601px) {
+	.browse.mangaStore > section:first-child {
+		min-height: 152px;
+		padding: 4px 3vw;
+	}
+	.browse.mangaStore .spread h1 {
+		font-size: 27px;
+		padding-top: 28px;
+	}
+	.browse.mangaStore .tools .search {
+		flex-basis: 134px;
+	}
+	.browse.mangaStore .tools select {
+		flex-basis: 76px;
+		padding: 6px 1px;
+		font-size: 13px;
+	}
+	.browse.mangaStore .spread button {
+		padding: 5px;
+	}
+	main.browse.mangaStore {
+		--floor-h: min(74vw, max(58.334vw, 350px));
+	}
+}
+.mangaFloor {
+	position: relative;
+	width: 100vw;
+	margin-inline: calc(50% - 50vw);
+}
+.mangaRail {
+	position: relative;
+	overflow: hidden;
+	isolation: isolate;
+	touch-action: none;
+	user-select: none;
+	height: var(--floor-h);
+	background: #382b26 url(/manga-aisle.webp) 50% top / cover no-repeat;
+	cursor: grab;
+}
+.mangaView {
+	position: absolute;
+	left: 50%;
+	top: var(--axis);
+	width: 0;
+	height: 0;
+	pointer-events: none;
+}
+.bookRail {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1970px;
+	height: 192px;
+	transform-origin: 0 0;
+	overflow: clip;
+	pointer-events: auto;
+}
+.bookRun {
+	position: absolute;
+	inset: 0;
+	will-change: transform;
+}
+.mangaRail button.shelfVolume,
+.mangaInspect .openVolume {
+	display: block;
+	position: absolute;
+	top: 0;
+	width: 127px;
+	height: 184px;
+	background: none;
+	padding: 0;
+	border: 0;
+	touch-action: none;
+	transform-origin: 50% 100%;
+	box-shadow:
+		4px 3px 6px #0c0403aa,
+		0 2px 2px #110600;
+	cursor: pointer;
+	border-radius: 1% 3% 2% 1%;
+}
+.tankobon,
+.mangaCover,
+.mangaLeaves,
+.mangaHead {
+	display: block;
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+.tankobon {
+	transform-style: preserve-3d;
+	transform: rotateY(-3deg);
+	transition: translate 0.19s ease-out;
+}
+.mangaCover {
+	background: var(--tint);
+	border-radius: 1% 3% 1.5% 1%;
+	overflow: hidden;
+	box-shadow: 0 0 1px #261c10;
+}
+.mangaLeaves,
+.mangaHead {
+	background:
+		repeating-linear-gradient(to right, #59402655 0px, transparent 1px 1.8px),
+		var(--tint);
+	left: 99.5%;
+	width: var(--depth);
+	top: 1%;
+	bottom: 1%;
+	transform-origin: left;
+	transform: rotateY(90deg);
+}
+.mangaHead {
+	left: 1%;
+	top: .6%;
+	height: var(--depth);
+	width: 98%;
+	transform-origin: top;
+	transform: rotateX(-90deg);
+	background:
+		repeating-linear-gradient(#734c2933, transparent 1px 1.6px), var(--tint);
+}
+.tankobon .cover {
+	height: 100%;
+	margin: 0;
+	max-height: none;
+	background: var(--tint);
+	color: #34251e;
+}
+.tankobon .cover strong {
+	background: var(--tint);
+	font-size: 15px;
+	color: #34251e;
+	padding: 10px;
+	border: 0;
+}
+.tankobon .cover img {
+	object-fit: cover;
+}
+.mangaCover:after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(
+			90deg,
+			#190c0555,
+			#fff5 2%,
+			#240e063d 4%,
+			#fff2 5%,
+			transparent 10%,
+			transparent 96%,
+			#0002 99%,
+			#fff7
+		),
+		linear-gradient(
+			164deg,
+			transparent 8%,
+			#fffcdf26 var(--gleam),
+			transparent calc(var(--gleam) + 8%)
+		),
+		linear-gradient(#19120b45, transparent 23%, transparent 88%, #210e0833);
+	box-shadow:
+		inset 0 1px 1px #fff6,
+		inset 0 -2px 2px #2b1e17a6;
+}
+.mangaCover > .usedLabel {
+	position: absolute;
+	right: 6%;
+	bottom: 5%;
+	background: #e7dbb1;
+	color: #722819;
+	padding: 2px 5px;
+	font-size: 10px;
+	transform: rotate(-4deg);
+}
+@media (hover: hover) {
+	.shelfVolume:is(:hover, :focus-visible) {
+		z-index: 2;
+	}
+	.shelfVolume:is(:hover, :focus-visible) .tankobon {
+		translate: 7px -3px;
+		transform: rotateY(-7deg);
+		box-shadow: -7px 6px 10px #0007;
+	}
+}
+.mangaInspect {
+	width: min(94vw, 650px);
+	border: 0;
+	border-radius: 6px;
+	text-align: center;
+	background: #eee5d2;
+	color: #241e19;
+	max-height: 95dvh;
+	padding: 18px;
+}
+.mangaInspect::backdrop {
+	background: #0c0606aa;
+}
+.mangaInspect .openVolume {
+	position: relative;
+	margin: 24px auto 14px;
+	width: min(39vw, 29dvh, 277px);
+	transition: translate 0.55s;
+	height: auto;
+	aspect-ratio: 127 / 184;
+	perspective: 1050px;
+}
+.openVolume .tankobon {
+	transform-origin: left;
+	transition: transform 0.55s;
+}
+.openVolume.flipped {
+	translate: 48% 0;
+}
+.openVolume .mangaCover {
+	backface-visibility: hidden;
+}
+.openVolume :is(.mangaHead, .mangaLeaves) {
+	display: none;
+}
+.openVolume .tankobon:after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	transform: rotateY(180deg);
+	backface-visibility: hidden;
+	background:
+		linear-gradient(
+			to left,
+			#927e6355,
+			transparent 11%,
+			transparent 94%,
+			#a3896622
+		),
+		#f6eedb;
+	box-shadow:
+		inset 1px 0 0 #ab976f,
+		-2px 4px 6px #35190140;
+}
+.openVolume.flipped .tankobon {
+	transform: rotateY(-172deg);
+}
+.openVolume.flipped .tankobon:after {
+	border-left: 2px solid #68533e;
+}
+
+.insideVolume {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(90deg, #c7b599, #fffbed 12%, #f7edd8);
+	padding: 22% 12%;
+	overflow: auto;
+	font:
+		16px / 1.5 Georgia,
+		serif;
+}
+.insideVolume b {
+	display: block;
+	margin-bottom: 15%;
+}
+.mangaInspect .line {
+	justify-content: center;
+}
+.mangaFloor .windControl {
+	position: absolute;
+	right: 12px;
+	top: 12px;
+	background: #160e0ccb;
+	color: #fff6e6;
+	font-size: 12px;
+	border: 1px solid #fff4;
+	padding: 6px 10px;
+}
+/* The four cuts follow the hanging seams in the transparent camera pass. */
+.noren {
+	position: absolute;
+	left: 520px;
+	top: -440px;
+	pointer-events: none;
+}
+.noren b {
+	position: absolute;
+	width: 560px;
+	height: 188px;
+	background: url(/manga-noren.webp) no-repeat;
+	transform-origin: 50% 44px;
+	animation: norenDraft 8.7s ease-in-out infinite;
+	clip-path: polygon(0 0, 168px 0, 156px 100%, 0 100%);
+}
+.noren b:nth-child(2) {
+	clip-path: polygon(168px 0, 286px 0, 268px 100%, 156px 100%);
+	animation-delay: -0.22s;
+}
+.noren b:nth-child(3) {
+	clip-path: polygon(286px 0, 403px 0, 384px 100%, 268px 100%);
+	animation-delay: -0.41s;
+}
+.noren b:nth-child(4) {
+	clip-path: polygon(403px 0, 100% 0, 100% 100%, 384px 100%);
+	animation-delay: -0.62s;
+}
+@keyframes norenDraft {
+	0%,
+	100% {
+		transform: skewX(-0.6deg);
+	}
+	16% {
+		transform: skewX(1.2deg);
+	}
+	32% {
+		transform: skewX(-1.55deg);
+	}
+	46% {
+		transform: skewX(0.3deg);
+	}
+	65% {
+		transform: skewX(-3.1deg);
+	}
+	82% {
+		transform: skewX(1.9deg);
+	}
+}
+.shopBreeze i {
+	position: absolute;
+	left: 980px;
+	top: -410px;
+	width: 1.4px;
+	height: 65px;
+	background: #63391e;
+	transform-origin: top;
+	--swing: 2.6deg;
+	animation: mangaWind 8.7s ease-in-out infinite;
+}
+.shopBreeze i:before {
+	content: "";
+	position: absolute;
+	bottom: -4px;
+	left: -4px;
+	width: 10px;
+	height: 12px;
+	background: radial-gradient(at 26% 18%, #fff7cc, #9a5724 30%, #34200f 78%);
+	border-radius: 50%;
+}
+.shopBreeze i:after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: -10px;
+	width: 20px;
+	height: 88px;
+	background:
+		linear-gradient(97deg, #382d2944, transparent 53%, #fff3),
+		url(/room/45434.jpg) center / cover;
+	transform-origin: 50% 0;
+	--swing: 7.2deg;
+	animation: mangaWind 8.7s ease-in-out 0.14s infinite;
+}
+.shopBreeze i:nth-child(2) {
+	left: -267px;
+	top: -263px;
+	height: 31px;
+	--swing: 1.3deg;
+	animation-delay: -1.25s;
+	animation-duration: 11.3s;
+}
+.shopBreeze i:nth-child(2):after {
+	height: 57px;
+	background-image: url(/room/55738.jpg);
+	--swing: 4.4deg;
+	animation-delay: -1.13s;
+	animation-duration: 11.3s;
+}
+.shopBreeze i:nth-child(3) {
+	left: 177px;
+	top: -340px;
+	height: 49px;
+	--swing: 1.9deg;
+	animation-delay: -0.7s;
+	animation-duration: 9.6s;
+}
+.shopBreeze i:nth-child(3):after {
+	height: 66px;
+	background-image: url(/room/h6.jpg);
+	--swing: 5.4deg;
+	animation-delay: -0.56s;
+	animation-duration: 9.6s;
+}
+.shopBreeze[data-stop="true"] b,
+.shopBreeze[data-stop="true"] i,
+.shopBreeze[data-stop="true"] i:after {
+	animation-play-state: paused;
+}
+/* The counterweight and its lighter strip settle after the same gust. */
+@keyframes mangaWind {
+	0%,
+	100% {
+		transform: rotate(calc(0.12 * var(--swing)));
+	}
+	15% {
+		transform: rotate(calc(-0.42 * var(--swing)));
+	}
+	29% {
+		transform: rotate(calc(0.37 * var(--swing)));
+	}
+	41% {
+		transform: rotate(calc(-0.18 * var(--swing)));
+	}
+	51% {
+		transform: rotate(calc(0.09 * var(--swing)));
+	}
+	65% {
+		transform: rotate(var(--swing));
+	}
+	76% {
+		transform: rotate(calc(-0.62 * var(--swing)));
+	}
+	85% {
+		transform: rotate(calc(0.38 * var(--swing)));
+	}
+	93% {
+		transform: rotate(calc(-0.21 * var(--swing)));
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.noren b,
+	.shopBreeze i,
+	.shopBreeze i:after {
+		animation: none;
+	}
+	.mangaStore :is(.tankobon, .openVolume) {
+		transition: none;
+	}
+}
+/* Combine each moving rail into a single composited surface. */
+.mangaRail[data-moving="true"] .tankobon {
+	transform: none;
+	transform-style: flat;
+	transition: none;
+}
+.mangaRail[data-moving="true"] :is(.mangaHead, .mangaLeaves) {
+	display: none;
+}
+.mangaRail[data-moving="true"] button.shelfVolume {
+	pointer-events: none;
+}
+.mangaRail[data-moving="true"] .tankobon {
+	translate: none;
+}
+.mangaRail .cover strong {
+	display: grid;
+	place-content: center;
+	line-height: 1.18;
+	text-align: center;
+	font-family: Georgia, serif;
+	background:
+		linear-gradient(180deg, #39211f12, transparent 50%, #4a271e1a), var(--tint);
+}
+
+.mangaRail[data-moving="true"] .bookRun :is(button, span, img) {
+	box-shadow: none;
+	border-radius: 0;
+}
+.mangaRail[data-moving="true"] .mangaCover:after {
+	display: none;
+}
+.still .mangaStore :is(.tankobon, .openVolume) {
+	transition: none;
+}
+.mangaStory {
+	position: absolute;
+	pointer-events: none;
+	left: -920px;
+	top: -320px;
+	width: 1840px;
+	height: 920px;
+}

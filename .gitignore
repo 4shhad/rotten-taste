@@ -1,0 +1,58 @@
+.env*
+!.env.example
+.tools/
+node_modules/
+dist/
+.data/
+references/
+refrences/
+assets/
+.DS_Store
+test-results/
+
+/*example*.mp4
+
+/manga characters/
+/scripts/models/manga-cast/__pycache__/
+
+# Private media exports
+/[Ll]etterboxd-*/
+/[Ll]etterboxd*.zip
+/homescreen characters/
+
+/Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+
+# Local deployment links, caches and credentials
+.vercel/
+.ruff_cache/
+__pycache__/
+*.log
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.dump
+*.sql.gz
+*.har
+*.tsbuildinfo
+playwright-report/
+coverage/
+.npmrc
+# Private artwork, captures, source material and exports
+/tv show reference/
+/generated_images/
+/Screenshot*.png
+/scripts/models/source/
+/*.zip
+/*.csv
+/*.xml
+/*.xml.gz
+/*.vrm
+/*journal*.json
+/*backup*.json
+/*export*.json
+/release-private/
+/RELEASE_READINESS.md
+# Optional licensed application attribution, supplied locally
+/public/tmdb.svg

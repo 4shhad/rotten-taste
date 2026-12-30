@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS google_identities(subject TEXT PRIMARY KEY, owner TEXT UNIQUE NOT NULL REFERENCES accounts(id) ON DELETE CASCADE, address TEXT NOT NULL);
+PRAGMA user_version=2;
